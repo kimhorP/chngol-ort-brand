@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Chngol Ort avatar — black">
+  <title>Chngol Ort avatar — black</title>
+  <rect width="256" height="256" fill="#000000"/>
+  <g transform="translate(128,128) scale(0.92) translate(-128,-119)">
+    <g transform="translate(16.225,228) scale(0.34130,-0.34130)">
+      <path d="M495 436Q543 436 571.0 418.0Q599 400 599 370V158Q599 105 577.5 69.5Q556 34 522.5 17.0Q489 0 452 0Q411 0 384.0 16.0Q357 32 335 50Q310 71 292.0 80.0Q274 89 251 91V0H105Q56 80 56 134Q56 190 105 193V384Q84 412 70.0 433.5Q56 455 56 467Q56 480 62.5 492.5Q69 505 87.0 526.0Q105 547 138 586H599V492H171Q159 482 159 474Q159 466 178.5 444.5Q198 423 251 384V191Q287 187 307.5 178.5Q328 170 349 153Q368 138 383.5 122.5Q399 107 417 107Q436 107 444.0 125.5Q452 144 452 165V224Q401 224 370.5 250.5Q340 277 340 321Q340 373 380.5 404.5Q421 436 495 436ZM452 297V356Q438 356 429.0 348.5Q420 341 420 326Q420 311 429.0 304.0Q438 297 452 297Z" fill="#FFFFFF"/>
+    </g>
+    <rect x="146" y="90" width="30" height="36" fill="#FFFFFF"/>
+    <path d="M160 112 A17 17 0 1 1 177 129 L177 152"
+          fill="none" stroke="#000000" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="177" cy="180" r="10" fill="#000000"/>
+  </g>
+</svg>
