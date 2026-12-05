@@ -1,6 +1,7 @@
 # ឆ្ងល់អត់ — Chngol Ort
 
-Logo and profile picture for the Khmer knowledge-sharing channel **ឆ្ងល់អត់**.
+Logo, profile picture and Facebook cover for the Khmer knowledge-sharing channel
+**ឆ្ងល់អត់**.
 
 The mark is the Khmer letter **ឆ** with a question mark cut into its bowl. The letter is the
 channel's initial and the question is its name: *ឆ្ងល់* (to wonder) + *អត់* (no / not) —
@@ -18,6 +19,20 @@ identifies first and rewards a second look.
 
 Each tile is a full-bleed square. The mark sits inside the inscribed circle with a safe
 margin, so TikTok's circular crop keeps it intact. Upload the 1024 PNG as the profile photo.
+
+## Facebook cover
+
+| File | What it is |
+|---|---|
+| `cover/chngol-ort-fb-cover-yellow.png` | 1640×624, yellow field, black lockup |
+| `cover/chngol-ort-fb-cover-black.png` | 1640×624, black field, yellow lockup |
+| `cover/chngol-ort-fb-cover-preview.png` | Both covers stacked for comparison |
+| `cover/fb-cover.html` | Source; render with headless Chrome (`#black` for the black version) |
+
+Exports are 2× Facebook's 820×312 page-cover size, so they stay sharp on retina screens.
+The lockup sits in the centre 1280 px (2× the 640 px mobile-safe width), and the
+bottom-left 400 px is kept clear for the profile picture. The black version uses the
+yellow avatar tile so the question mark stays visible as a yellow knockout.
 
 ## Colour
 
