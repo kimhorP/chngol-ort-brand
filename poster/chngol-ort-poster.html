@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="km">
+<head>
+<meta charset="utf-8">
+<title>ឆ្ងល់អត់ — Poster</title>
+<style>
+  @page { size: 1500px 1000px; margin: 0; }
+
+  @font-face {
+    font-family: 'Koulen';
+    src: url('fonts/Koulen-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+  }
+
+  :root {
+    --paper: #FFFFFF;
+    --yellow: #FFC93C;
+    --black: #000000;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--paper);
+  }
+
+  .canvas {
+    position: relative;
+    width: 1500px;
+    height: 1000px;
+    overflow: hidden;
+    background: var(--paper);
+    color: var(--black);
+    font-family: 'Koulen', 'Noto Sans Khmer', sans-serif;
+    font-weight: 400;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .inner {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 88px 64px 48px;
+  }
+
+  /* ---------- hero ---------- */
+  .rule {
+    height: 2px;
+    background: var(--black);
+  }
+
+  .hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 44px;
+    margin-top: 52px;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 116px;
+    line-height: 1.4;
+    font-weight: 400;
+  }
+
+  .mark-lg {
+    flex: 0 0 auto;
+    width: 500px;
+    height: 500px;
+    display: block;
+  }
+
+  /* ---------- pillars ---------- */
+  .pillars {
+    margin-top: auto;
+  }
+
+  .pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(4, max-content);
+    justify-content: space-between;
+    column-gap: 40px;
+    border-top: 2px solid var(--black);
+  }
+
+  .pillar {
+    padding-top: 20px;
+  }
+
+  .pillar .num {
+    display: inline-block;
+    background: var(--yellow);
+    color: var(--black);
+    font-size: 24px;
+    line-height: 1;
+    padding: 5px 11px 8px;
+  }
+
+  .pillar h2 {
+    margin: 12px 0 0;
+    font-size: 42px;
+    line-height: 1.3;
+    font-weight: 400;
+  }
+
+  /* ---------- footer ---------- */
+  .bar {
+    flex: 0 0 auto;
+    height: 112px;
+    background: var(--yellow);
+    color: var(--black);
+    display: flex;
+    align-items: center;
+    padding: 0 64px;
+  }
+
+  .bar .cta {
+    font-size: 32px;
+    line-height: 1;
+  }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="mark" viewBox="0 0 256 256">
+    <g transform="translate(26.54,25.99) scale(0.789)">
+      <g transform="translate(16.225,228) scale(0.34130,-0.34130)">
+        <path fill="#000000" d="M495 436Q543 436 571.0 418.0Q599 400 599 370V158Q599 105 577.5 69.5Q556 34 522.5 17.0Q489 0 452 0Q411 0 384.0 16.0Q357 32 335 50Q310 71 292.0 80.0Q274 89 251 91V0H105Q56 80 56 134Q56 190 105 193V384Q84 412 70.0 433.5Q56 455 56 467Q56 480 62.5 492.5Q69 505 87.0 526.0Q105 547 138 586H599V492H171Q159 482 159 474Q159 466 178.5 444.5Q198 423 251 384V191Q287 187 307.5 178.5Q328 170 349 153Q368 138 383.5 122.5Q399 107 417 107Q436 107 444.0 125.5Q452 144 452 165V224Q401 224 370.5 250.5Q340 277 340 321Q340 373 380.5 404.5Q421 436 495 436ZM452 297V356Q438 356 429.0 348.5Q420 341 420 326Q420 311 429.0 304.0Q438 297 452 297Z"/>
+      </g>
+      <rect x="146" y="90" width="30" height="36" fill="#000000"/>
+    </g>
+    <g transform="translate(128,128) scale(0.92) translate(-128,-119)">
+      <path d="M160 112 A17 17 0 1 1 177 129 L177 152"
+            fill="none" stroke="#FFFFFF" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="177" cy="180" r="10" fill="#FFFFFF"/>
+    </g>
+  </symbol>
+</svg>
+
+<div class="canvas">
+
+  <div class="inner">
+
+    <div class="rule"></div>
+
+    <section class="hero">
+      <h1>ខ្ញុំចែករំលែក<br>អ្វីដែលខ្ញុំឆ្ងល់។</h1>
+      <svg class="mark-lg" aria-hidden="true"><use href="#mark"></use></svg>
+    </section>
+
+    <section class="pillars">
+      <div class="pillars-grid">
+
+        <div class="pillar">
+          <div class="num">០១</div>
+          <h2>ចំណេះដឹងឌីជីថល</h2>
+        </div>
+
+        <div class="pillar">
+          <div class="num">០២</div>
+          <h2>ហេតុអ្វី &amp; យ៉ាងម៉េច</h2>
+        </div>
+
+        <div class="pillar">
+          <div class="num">០៣</div>
+          <h2>រឿងពិត &amp; ការយល់ច្រឡំ</h2>
+        </div>
+
+        <div class="pillar">
+          <div class="num">០៤</div>
+          <h2>ចម្ងល់ផ្ទាល់ខ្លួន</h2>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+  <footer class="bar">
+    <span class="cta">ឆ្ងល់អត់? មកឆ្ងល់ជាមួយខ្ញុំ។</span>
+  </footer>
+
+</div>
+</body>
+</html>
